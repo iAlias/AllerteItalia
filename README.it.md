@@ -7,6 +7,8 @@
 [![Versione](https://img.shields.io/badge/versione-0.1.1-orange)](custom_components/allerte_italia/manifest.json)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
 
+[![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇬🇧 [Read in English](README.md)
 
 Quattro fonti pubbliche italiane, sorvegliate in un posto solo, con le soglie che

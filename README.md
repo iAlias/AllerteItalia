@@ -7,6 +7,8 @@
 [![Version](https://img.shields.io/badge/version-0.1.1-orange)](custom_components/allerte_italia/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 Four public Italian data sources, watched from a single integration, with thresholds you set from the UI: **no automation-writing required** to be told when diesel drops below €1.70 or the ground shakes near home.
