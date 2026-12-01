@@ -3,7 +3,7 @@
 **Fuel prices, earthquakes, Civil Protection alerts and heat waves in Home Assistant — with notifications that fire only when you decide they should.**
 
 [![Validate](https://github.com/iAlias/AllerteItalia/actions/workflows/validate.yml/badge.svg)](https://github.com/iAlias/AllerteItalia/actions/workflows/validate.yml)
-[![HACS](https://img.shields.io/badge/HACS-custom-41BDF5)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-41BDF5)](https://www.home-assistant.io/)
 [![Version](https://img.shields.io/badge/version-0.1.1-orange)](custom_components/allerte_italia/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -43,11 +43,15 @@ Four public Italian data sources, watched from a single integration, with thresh
 
 ## Installation
 
-**HACS** → Integrations → ⋮ menu → *Custom repositories* → add
-`https://github.com/iAlias/AllerteItalia` with category **Integration** →
-install and restart Home Assistant.
+### From the Home Assistant Marketplace (recommended)
 
-Then go to *Settings → Devices & services → Add integration → Allerte Italia*.
+1. Open **Settings → Marketplace**.
+2. Select **Add from link** in the upper-right corner.
+3. Paste `https://github.com/iAlias/AllerteItalia` and select **Add** (type **Integration**, if asked).
+4. Open **Allerte Italia**, select **Install** and restart if asked.
+5. **Settings → Devices & services → Add integration → Allerte Italia**
+
+On Home Assistant 2026.10 or older, use HACS instead: **Custom repositories**, category **Integration**.
 
 ---
 

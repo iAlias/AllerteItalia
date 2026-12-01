@@ -3,7 +3,7 @@
 **Prezzi dei carburanti, terremoti, allerte della Protezione Civile e ondate di calore in Home Assistant — con notifiche che scattano solo quando lo decidi tu.**
 
 [![Validate](https://github.com/iAlias/AllerteItalia/actions/workflows/validate.yml/badge.svg)](https://github.com/iAlias/AllerteItalia/actions/workflows/validate.yml)
-[![HACS](https://img.shields.io/badge/HACS-custom-41BDF5)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-41BDF5)](https://www.home-assistant.io/)
 [![Versione](https://img.shields.io/badge/versione-0.1.1-orange)](custom_components/allerte_italia/manifest.json)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
 
@@ -45,11 +45,15 @@ avvisato quando il gasolio scende sotto 1,70 € o quando trema la terra vicino 
 
 ## Installazione
 
-**HACS** → Integrazioni → menu ⋮ → *Repository personalizzati* → aggiungi
-`https://github.com/iAlias/AllerteItalia` con categoria **Integration** →
-installa e riavvia Home Assistant.
+### Dal Marketplace di Home Assistant (consigliato)
 
-Poi *Impostazioni → Dispositivi e servizi → Aggiungi integrazione → Allerte Italia*.
+1. Apri **Impostazioni → Marketplace**.
+2. Scegli **Add from link** in alto a destra.
+3. Incolla `https://github.com/iAlias/AllerteItalia` e premi **Add** (tipo **Integration**, se richiesto).
+4. Apri **Allerte Italia**, premi **Installa** e riavvia se richiesto.
+5. **Impostazioni → Dispositivi e servizi → Aggiungi integrazione → Allerte Italia**
+
+Con Home Assistant 2026.10 o precedenti si usa HACS: **Repository personalizzati**, categoria **Integration**.
 
 ---
 
