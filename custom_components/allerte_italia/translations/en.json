@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "What to monitor",
+        "data": {
+          "radius_fuel": "Fuel station radius (km)",
+          "fuel_types": "Fuel types",
+          "radius_quakes": "Earthquake radius (km)",
+          "alert_town": "Municipality for Civil Protection alerts",
+          "temperature_entity": "Temperature entity (optional)",
+          "humidity_entity": "Humidity entity (optional)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Allerte Italia is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Thresholds and notifications",
+        "data": {
+          "notify_service": "Notification service",
+          "fuel_enabled": "Fuel price notifications",
+          "fuel_threshold": "Notify below this price (EUR/l)",
+          "fuel_per_station": "One sensor per station",
+          "quake_enabled": "Earthquake notifications",
+          "quake_min_magnitude": "Minimum magnitude",
+          "alert_enabled": "Civil Protection alert notifications",
+          "alert_min_level": "Minimum alert level",
+          "heat_enabled": "Heat wave notifications",
+          "heat_threshold": "Heat threshold (°C)"
+        }
+      }
+    }
+  }
+}

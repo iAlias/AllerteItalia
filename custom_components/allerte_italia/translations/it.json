@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cosa monitorare",
+        "data": {
+          "radius_fuel": "Raggio distributori (km)",
+          "fuel_types": "Tipi di carburante",
+          "radius_quakes": "Raggio terremoti (km)",
+          "alert_town": "Comune per le allerte della Protezione Civile",
+          "temperature_entity": "Entità temperatura (facoltativa)",
+          "humidity_entity": "Entità umidità (facoltativa)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Allerte Italia è già configurata."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Soglie e notifiche",
+        "data": {
+          "notify_service": "Servizio di notifica",
+          "fuel_enabled": "Notifiche prezzo carburanti",
+          "fuel_threshold": "Avvisa sotto questo prezzo (€/l)",
+          "fuel_per_station": "Un sensore per ogni distributore",
+          "quake_enabled": "Notifiche terremoti",
+          "quake_min_magnitude": "Magnitudo minima",
+          "alert_enabled": "Notifiche allerte Protezione Civile",
+          "alert_min_level": "Livello minimo di allerta",
+          "heat_enabled": "Notifiche ondate di calore",
+          "heat_threshold": "Soglia di calore (°C)"
+        }
+      }
+    }
+  }
+}
